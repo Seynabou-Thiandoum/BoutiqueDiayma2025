@@ -52,6 +52,7 @@ namespace P2FixAnAppDotNetCode
                     new CultureInfo("wo"),
                 };
 
+
                 opts.DefaultRequestCulture = new RequestCulture("en");
                 // Formatting numbers, dates, etc.
                 opts.SupportedCultures = supportedCultures;
